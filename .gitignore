@@ -1,0 +1,10 @@
+
+# Terraform
+.terraform
+*.tfstate
+*.tfstate.backup
+.idea
+.terraform.lock.hcl
+
+# Mac
+.DS_Store
